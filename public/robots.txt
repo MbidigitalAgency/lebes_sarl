@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://www.mbidigitalagency.com
+
+# Sitemaps
+Sitemap: https://www.mbidigitalagency.com/sitemap.xml
